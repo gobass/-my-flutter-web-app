@@ -43,3 +43,8 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Large files that should not be in Git
+*.zip
+*.tar.gz
+gradle-*.zip
