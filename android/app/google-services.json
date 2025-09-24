@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235457982909",
+    "project_id": "tf20-6669d",
+    "storage_bucket": "tf20-6669d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235457982909:android:c7dd2fd9bfd08d3d0562d4",
+        "android_client_info": {
+          "package_name": "com.example.nashmi_tf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6OPxEZsUJJHsrY231EGMZtY7bvCOiHt8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
